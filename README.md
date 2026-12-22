@@ -1,4 +1,4 @@
-# Web Development Laboratory (RU-100-01-00002-V2) – Set B
+# Web Development Laboratory (RU-26-00240)
 
 **Rungta International Skills University, Bhilai**  
 School of Computer Science and Engineering  
