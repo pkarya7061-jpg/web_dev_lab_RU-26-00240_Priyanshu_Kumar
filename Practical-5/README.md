@@ -1,6 +1,6 @@
-# Practical 5 – InnovateX 2026 College Event Website
+# Practical 5 – Small College Event Website (Rungta Utsav 2027)
 
-This folder contains the college event website designed for **Unit 5: Web Hosting and Deployment**.
+Created for **Unit 5: Web Hosting and Deployment** using HTML and CSS with an organized folder structure, published via **GitHub Pages**.
 
 ## Folder Structure
 
@@ -10,19 +10,18 @@ Practical-5/
 ├── css/
 │   └── style.css
 ├── images/
-│   ├── hero-banner.png
-│   ├── coding-event.png
-│   └── robotics-event.png
+│   ├── college-fest-banner.png
+│   ├── coding-contest.png
+│   └── cultural-night.png
 ├── screenshot.png
 └── README.md
 ```
 
-## Deploying on GitHub Pages
+## Features Included
+- Event name (**Rungta Utsav 2027**), date (**15–16 January 2027**), venue, schedule table, and contact details
+- Clean navigation links (`Home`, `About`, `Events`, `Schedule`, `Contact`)
+- Organized `css/` and `images/` folders
+- Responsive layout for mobile and desktop screens
 
-1. Go to the repository **Settings** on GitHub.
-2. Open the **Pages** section in the left sidebar.
-3. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then click **Save**.
-5. Once published, open:
-   - Main landing page: `https://<your-username>.github.io/<repo-name>/`
-   - Practical 5 Event Website: `https://<your-username>.github.io/<repo-name>/Practical-5/`
+## Live GitHub Pages Link
+- `https://pkarya7061-jpg.github.io/web-dev-lab-RU-26-00240/Practical-5/`

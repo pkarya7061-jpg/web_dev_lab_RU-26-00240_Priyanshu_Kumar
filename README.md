@@ -32,13 +32,13 @@ Each practical is organized inside its own separate folder. Wherever CSS or Java
 │   ├── script.js               # Calculator logic (DOM, addEventListener)
 │   └── screenshot.png
 └── Practical-5/
-    ├── index.html              # InnovateX 2026 College Event Website
+    ├── index.html              # Rungta Utsav 2027 – Small College Event Website
     ├── css/
     │   └── style.css           # Organized CSS folder
     ├── images/
-    │   ├── hero-banner.png
-    │   ├── coding-event.png
-    │   └── robotics-event.png
+    │   ├── college-fest-banner.png
+    │   ├── coding-contest.png
+    │   └── cultural-night.png
     ├── screenshot.png
     └── README.md               # GitHub Pages deployment guide
 ```
@@ -102,9 +102,9 @@ Each practical is organized inside its own separate folder. Wherever CSS or Java
 ---
 
 ### Practical 5 – Unit 5: Web Hosting and Deployment
-**Publish a College Event Website Using GitHub Pages** (`Practical-5/index.html`, `Practical-5/css/style.css`, `Practical-5/images/`)
-- Event name (**InnovateX 2026**), date, venue, full schedule table, and contact details
+**Create a Small College Event Website Using HTML and CSS & Publish on GitHub Pages** (`Practical-5/index.html`, `Practical-5/css/style.css`, `Practical-5/images/`)
+- Event name (**Rungta Utsav 2027**), date (**15–16 January 2027**), venue, schedule table, and contact details
 - Organized folder structure separating HTML, CSS (`css/`), and images (`images/`)
-- Ready for deployment using **GitHub Pages** (`Settings → Pages → Branch: main → / (root)`)
+- Published live with **GitHub Pages**: `https://pkarya7061-jpg.github.io/web-dev-lab-RU-26-00240/Practical-5/`
 
 ![Practical 5 Screenshot](Practical-5/screenshot.png)
